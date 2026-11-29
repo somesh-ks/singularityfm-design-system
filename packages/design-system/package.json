@@ -110,13 +110,13 @@
   },
   "devDependencies": {
     "@base-ui/react": "^1.9.0",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "astro": "^7.4.13",
     "esbuild": "0.28.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tsx": "^4.23.15",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
