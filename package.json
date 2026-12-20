@@ -26,15 +26,15 @@
     "version-packages": "changeset version && pnpm run system"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@changesets/cli": "3.0.3",
+    "@biomejs/biome": "^2.6.11",
+    "@changesets/cli": "3.2.0",
     "@emnapi/core": "1.11.3",
     "@emnapi/runtime": "1.11.3",
     "@phosphor-icons/core": "2.1.1",
-    "@types/node": "^26.6.6",
-    "playwright-core": "1.65.1",
-    "tsx": "^4.23.15",
+    "@types/node": "^26.6.12",
+    "playwright-core": "1.66.0",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
