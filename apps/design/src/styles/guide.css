@@ -908,9 +908,9 @@
     /* A row that is not the current page brings its chevron to full ink under the pointer; the current
        pill's chevron keeps the pill's. */
     .guide-nav-entry:has(> .app-nav-item:not([aria-current="page"])):is(
-        :has(> .app-nav-item:hover),
-        :has(> .guide-nav-toggle:hover)
-      )
+      :has(> .app-nav-item:hover),
+      :has(> .guide-nav-toggle:hover)
+    )
       > .guide-nav-toggle {
       color: var(--color-on-surface);
     }

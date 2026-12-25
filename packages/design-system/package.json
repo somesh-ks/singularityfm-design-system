@@ -98,7 +98,7 @@
     "./*": "./src/*.ts"
   },
   "peerDependencies": {
-    "@base-ui/react": "^1.10.0",
+    "@base-ui/react": "^1.9.0",
     "astro": "^7.4.10",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
