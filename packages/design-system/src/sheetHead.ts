@@ -26,10 +26,7 @@ export const iconHtml = (name: IconName, size: IconSize = "md"): string => {
 };
 
 export type SheetClose =
-  | "data-create-close"
-  | "data-panel-close"
-  | "data-dialog-close"
-  | "data-menu-close";
+  "data-create-close" | "data-panel-close" | "data-dialog-close" | "data-menu-close";
 
 /**
  * A sheet's one header row (2026-10-20): the title at the start, Close at the end, in every sheet at

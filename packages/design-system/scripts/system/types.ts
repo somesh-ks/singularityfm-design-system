@@ -3,14 +3,7 @@ import type { A11yGuidance, Experimental } from "../../src/guidance.js";
 import type { PropRow } from "./props.js";
 
 export type PartKind =
-  | "action"
-  | "selection"
-  | "navigation"
-  | "feedback"
-  | "container"
-  | "field"
-  | "layout"
-  | "display";
+  "action" | "selection" | "navigation" | "feedback" | "container" | "field" | "layout" | "display";
 
 /** What an author writes for a part: the judgment. The build derives the rest from the code. */
 export interface PartSource {
