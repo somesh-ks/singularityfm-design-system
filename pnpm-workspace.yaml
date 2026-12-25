@@ -7,3 +7,6 @@ packages:
 # GHSA-mrhx-c7xc-m3w5, which fails the CI audit.
 overrides:
   "@vercel/cli-config>zod": 4.6.7
+  # Only the build uses it: svgo, under astro, still asks for domutils 3, and no 3.x has the fix for
+  # GHSA-42h4-gpjh-8xhf and GHSA-67qx-9g9r-35qr, which fail the CI audit.
+  "domutils@<4.1.0": ^4.1.0
